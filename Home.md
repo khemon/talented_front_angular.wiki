@@ -7,6 +7,8 @@
     npm install ng2-select --save
 
     npm install angular-in-memory-web-api
+    
+    npm install angular2-google-maps
 
     npm start
 
